@@ -20,6 +20,6 @@ Linux · Docker · Docker Compose · Nginx · Bash · systemd · GitHub Actions 
 
 ### Reach me
 
-[LinkedIn](https://www.linkedin.com/in/mohamad-al-ghoush-0aa2a62a7/)
+[LinkedIn](https://www.linkedin.com/in/mohamad-al-ghoush/)
 
 ![GitHub metrics](/metrics.svg)
